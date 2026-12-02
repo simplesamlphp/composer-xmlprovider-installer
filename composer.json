@@ -3,6 +3,14 @@
     "description": "A composer plugin that will auto-generate a classmap with all classes that implement SerializableElementInterface.",
     "license": "LGPL-2.1-only",
     "type": "composer-plugin",
+    "authors": [
+        {
+            "name": "Tim van Dijen",
+            "email": "tvdijen@gmail.com",
+            "homepage": "https://www.buymeacoffee.com/tvdijen",
+            "role": "Main developer"
+        }
+    ],
     "autoload": {
         "psr-4": {
             "SimpleSAML\\Composer\\XMLProvider\\": "src/"
